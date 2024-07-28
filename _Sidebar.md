@@ -6,3 +6,4 @@
   * [监听事件](./监听事件)
   * [对象](./对象)
   * [KMarkdown](./KMarkdown)
+  * [CardMessage](./CardMessage)
