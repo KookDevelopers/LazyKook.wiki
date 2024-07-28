@@ -2,6 +2,8 @@
 ---
 ### 解析
 通过`KMarkdown`的原始文本转为代码可操作的实例对象
+- 相关用法: KMarkdown(contents)
+
 ```kotlin
 val contents = KMarkdownContent.parseMarkdown(
     "KOOK是最好的~~语音~~软件\n" +
